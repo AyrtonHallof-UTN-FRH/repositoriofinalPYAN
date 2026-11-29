@@ -236,7 +236,7 @@ def main():
     st.markdown("En esta aplicación se puede obtener el perfil de velocidades sobre una placa plana con succión")
     st.markdown("que viene determinado por la siguiente ecuación diferencial:")
     st.latex(r"V_w \frac{du}{dy} + \nu \frac{d^2u}{dy^2} = 0")
-    st.markdown("La ecuación se resuelve aplicando un esquema de diferencias finitas y/o aplicando el método del tiro (*shooting method*).")
+    st.markdown("La ecuación se resuelve aplicando un esquema de diferencias finitas y aplicando el método del tiro.")
     st.markdown("Los resultados numéricos se comparan con la solución analítica de la ecuación diferencial.")
 
   # Configuracion de pestaña de graficos
